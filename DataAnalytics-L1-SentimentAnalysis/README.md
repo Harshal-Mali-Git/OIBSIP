@@ -25,5 +25,4 @@ To build a machine learning model that can understand text and predict its senti
 ## Result
 The model predicts whether the given text is Positive, Negative, or Neutral.
 
-## Author
-Harshal Mali
+
